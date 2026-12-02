@@ -1,0 +1,14 @@
+.fleche-media-anchor { position: relative; }
+.fleche-media {
+  position: absolute; top: 8px; right: 8px; z-index: 20;
+  width: 34px; height: 34px; display: grid; place-items: center;
+  border: 1px solid #ffffff99; border-radius: 50%;
+  color: #fff; background: #101318e8; cursor: pointer; font: bold 17px sans-serif;
+}
+.fleche-media:hover { background: #252c36; }
+.fleche-media:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.fleche-media:disabled { cursor: progress; }
+.fleche-media-status {
+  position: absolute; right: 8px; top: 48px; z-index: 20;
+  padding: 6px 10px; border-radius: 8px; background: #101318; color: white; font: 13px sans-serif;
+}
